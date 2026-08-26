@@ -25,6 +25,15 @@ cd hover-crunch
 zig build run -- racecar hello
 ```
 
+## How it works
+
+Checks whether each given word is a palindrome (reads the same forwards and backwards). Non-alphanumeric characters are ignored and case is folded before comparing from both ends.
+
+## Options
+
+- `word ...` - one or more words to test
+- run with `zig build run -- <word> [word...]`
+
 ## Example
 
 ```bash
